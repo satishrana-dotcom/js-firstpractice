@@ -51,6 +51,9 @@ let negValue = -value;
 // console.log("b" > "a") // true
 // console.log("2" > "12") // true => lexicographical comparison       
 
-console.log(null>0)
-console.log(null>=0 )
-console.log(null==0 )
+// console.log(null>0)
+// console.log(null>=0 )
+// console.log(null==0 )
+console.log(undefined==0) //false
+console.log(undefined>0) //false
+console.log(undefined<0) //false
