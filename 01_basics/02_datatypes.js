@@ -45,7 +45,7 @@ let myObj = {
 }
 const heroes = ["shaktiman", "naagraj", "doga"];
 const myFunction = function (){
-    
+
     console.log("Hello world");
 
 }
@@ -55,4 +55,26 @@ const myFunction = function (){
 // console .log (typeof myFunction) // function
 //console .log (typeof heroes)// object
 //console .log (typeof myObj) // object
+
+// !!!!!!!!!!!!!!!!!!!!!!!!!! Memory in JAVASCRIPT!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+// stack (premitive)
+//  and heap(non premitive) 
+
+let myName = "satish"; // stored in stack
+let anotherName ="Sattu"; 
+anotherName = "sat";
+// console.log(myName);
+// console.log(anotherName);
+
+let userOne ={
+    email : "user@google.com", // stored in heap
+    upi:"user@ypl"
+}
+let userTwo= userOne;
+userTwo.email = " sattu@google.com"
+
+console.log(userOne.email);
+console.log(userTwo.email);   
+
 
